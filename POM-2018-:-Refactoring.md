@@ -1,4 +1,3 @@
-## Refactoring part: 
 
 ### 1)	Fixing the dependency XMLHttpRequest problem
 
